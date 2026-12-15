@@ -1,7 +1,7 @@
 {
   "applicationId": "de.schneider.sehtraining",
-  "version": "14.0.0",
+  "version": "15.0.0",
   "resourcesURL": "https://raw.githubusercontent.com/huelli9/sehtraining-update/main/resources.neu",
-  "sha256": "831be4b3c2de7b3e533df5ddd695e012124cc1f6eb7c9f25c86fd3eb9c921443",
+  "sha256": "df882593a4be22ef04c4faa19956824886608198c3d415fa47758bdd1ba5f28a",
   "data": {}
 }
