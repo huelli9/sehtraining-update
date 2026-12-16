@@ -13,6 +13,7 @@ Das Programm legt die Ziele deshalb genau dorthin, wo das Sehen ausfällt oder u
 1. **[Sehtraining_Windows.zip](https://github.com/huelli9/sehtraining-update/raw/main/Sehtraining_Windows.zip)** herunterladen, den Ordner „Sehtraining“ z. B. nach „Dokumente“ entpacken, `Sehtraining.exe` starten.
 2. Beim ersten Start: kurze Erklärung → Bildschirm einrichten (Diagonale, Sitzabstand) → **Sichtfeld grob messen**: Ein Auto fährt von außen zur Mitte, man schaut aufs Kreuz und drückt die Leertaste, sobald man es sieht (ca. 5 Minuten). Das Ergebnis kann mit verschiebbaren Kreisen nachjustiert werden.
 3. Üben – am besten täglich 15–30 Minuten. Fortschritt bleibt auf dem eigenen Rechner (Ordner `daten`).
+4. Später: **⚙ Einstellungen** oben rechts → „Sehfeld“: neu messen, Grenze nachjustieren und mit dem Altstand vergleichen (Bilder alt / neu / Unterschied, grün = besser, rot = schlechter).
 
 Liegt ein Gesichtsfeldbefund als Maske vor, hat er Vorrang; die Messung passt dann nur die Randzone an und zeigt Veränderungen.
 
