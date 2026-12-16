@@ -23,6 +23,12 @@ Liegt ein Gesichtsfeldbefund als Maske vor, hat er Vorrang; die Messung passt da
 - Training möglichst mit Augenarzt, Orthoptik oder Therapie absprechen.
 - Das Programm ist nicht digital signiert; Windows fragt evtl. nach („Weitere Informationen“ → „Trotzdem ausführen“). Benötigt die Microsoft Edge WebView2 Runtime (bei Windows 10/11 meist vorhanden).
 
+## Datenschutz
+
+- Alle Trainings- und Sichtfelddaten werden **nur auf dem eigenen Rechner** gespeichert (Ordner `daten`) und nicht übertragen. Keine Anmeldung, keine Werbung, kein Tracking.
+- **Update-Suche:** Auf Wunsch prüft das Programm beim Start, ob es eine neue Version gibt, und fragt dazu bei GitHub nach (`raw.githubusercontent.com`). Dabei sieht GitHub (Microsoft) – wie bei jedem Internetaufruf – die IP-Adresse des Rechners; es gilt die [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement). Andere Daten werden nicht gesendet. Beim ersten Start wird gefragt, ob gesucht werden soll; später abschaltbar unter Einstellungen → Updates. Vor jeder Installation fragt das Programm nach.
+- Auch beim Aufruf dieser Seite und beim Herunterladen gelten die Datenschutzbestimmungen von GitHub. Der Herausgeber dieses Programms erhält keine Daten.
+
 ## Dateien
 
 - `Sehtraining_Windows.zip` – Programm zum Herunterladen
